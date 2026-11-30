@@ -3,7 +3,7 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
-DOMAIN="aigel.rhom.is-a.bot"
+DOMAIN="tomybrain.github.io"
 
 grep -q "<title>aiGel</title>" "$ROOT/index.html"
 grep -q "rel=\"canonical\" href=\"https://$DOMAIN/\"" "$ROOT/index.html"
