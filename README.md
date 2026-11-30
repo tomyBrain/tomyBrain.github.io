@@ -3,7 +3,8 @@
 Organization site for the `tomyBrain` org, served at
 <https://tomybrain.github.io/>.
 
-It currently contains the aiGel page. The custom domain
+It currently contains the aiGel page with the three animated angels.
+Live: <https://tomybrain.github.io/>. The custom domain
 `aigel.rhom.is-a.bot` points here after the
 [free-domains PR](https://github.com/free-domains/is-a.bot/pull/931) merges.
 
